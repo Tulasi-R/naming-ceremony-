@@ -1,0 +1,342 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Little Princess | Naming Ceremony</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Nunito+Sans:wght@300;400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="floating-container" id="floatingContainer"></div>
+
+<button class="music-button" id="musicButton">♫ Music</button>
+<audio id="backgroundMusic" loop>
+  <source src="./music/Gaaju Bomma.mp3" type="audio/mpeg">
+</audio>
+
+<!-- WELCOME SCREEN -->
+
+<header class="hero" id="home">
+
+  <a class="brand-mark" href="#home" aria-label="RP monogram, home">
+    <span>RP</span>
+    <small>WITH LOVE</small>
+  </a>
+
+  <div class="hero-decoration">👑</div>
+  <div class="hero-content">
+
+    <p class="small-heading">A LITTLE PRINCESS IS ARRIVING</p>
+
+    <h1>Our Little Angel</h1>
+
+    <div class="hero-image">
+      <img src="./images/papa1.jpeg"
+           alt="Our baby girl"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+      <div class="photo-fallback">👶🏻💕</div>
+    </div>
+
+    <h2>You're Invited!</h2>
+
+    <p>
+      Join us to celebrate a beautiful new beginning
+      and the naming ceremony of our precious baby girl.
+    </p>
+
+    <button class="main-button"
+      onclick="document.getElementById('invitation').scrollIntoView({behavior:'smooth'})">
+      Open Our Invitation 💗
+    </button>
+
+    <div class="date-tag">26 • DECEMBER • 2026</div>
+
+  </div>
+</header>
+
+<!-- INVITATION -->
+
+<section class="section invitation" id="invitation">
+
+  <div class="section-icon">🌸</div>
+
+  <p class="eyebrow">WITH LOVE AND BLESSINGS</p>
+
+  <h2>A Special Day</h2>
+
+  <div class="invitation-card">
+
+    <p>With the blessings of the Almighty</p>
+
+    <p>and the love of our family,</p>
+
+    <h3>We joyfully invite you</h3>
+
+    <p>to celebrate the naming ceremony of</p>
+
+    <div class="baby-symbol">🧸</div>
+
+    <h2>Our Little Princess</h2>
+
+    <p>
+      Please join us and shower our little angel
+      with your love and blessings.
+    </p>
+
+    <div class="gold-line"></div>
+
+    <h3>26 December 2026</h3>
+
+    <p>We can't wait to celebrate with you! ❤️</p>
+
+  </div>
+</section>
+
+<!-- GUESS MY NAME / COUNTDOWN -->
+
+<section class="section suspense" id="suspense">
+
+  <div class="section-icon">🎀</div>
+
+  <p class="eyebrow">A LITTLE SECRET FOR EVERYONE</p>
+
+  <h2>Can You Guess My Name?</h2>
+
+  <p class="suspense-description">
+    My name is very special and my family has
+    a beautiful surprise for you!
+  </p>
+
+  <div class="mystery-card">
+
+    <div class="mystery-icon">🤫</div>
+
+    <p class="mystery-note">A LITTLE SECRET IS ON ITS WAY</p>
+    <p>My name is waiting to be revealed...</p>
+
+    <button class="guess-button" id="guessButton">
+      GUESS MY NAME! 💕
+    </button>
+
+    <div class="countdown-heading">
+      Until the big reveal ✨
+    </div>
+
+    <div class="countdown">
+
+      <div class="count-box">
+        <span id="days">00</span>
+        <small>DAYS</small>
+      </div>
+
+      <div class="count-box">
+        <span id="hours">00</span>
+        <small>HOURS</small>
+      </div>
+
+      <div class="count-box">
+        <span id="minutes">00</span>
+        <small>MINUTES</small>
+      </div>
+
+      <div class="count-box">
+        <span id="seconds">00</span>
+        <small>SECONDS</small>
+      </div>
+
+    </div>
+
+    <p class="waiting-message" id="waitingMessage">
+      A little patience, a lifetime of happiness! 💗
+    </p>
+
+  </div>
+
+</section>
+
+<!-- NAME REVEAL -->
+
+<section class="section revealed-content  reveal-section" hidden id="revealedName nameReveal">
+  <div id="hiddenName">
+
+    <div class="section-icon">🎁</div>
+
+    <h2>The Big Surprise Is Coming!</h2>
+
+    <p>Our little princess's name will be revealed when the countdown ends.</p>
+
+    <div class="locked-heart">💗</div>
+
+  </div>
+  <div id="revealedName" class="revealed-content" hidden>
+
+    <div class="celebration-crown">👑</div>
+
+    <p class="eyebrow">THE MOMENT WE HAVE BEEN WAITING FOR</p>
+
+    <h2>Our Princess Has A Name!</h2>
+
+    <div class="name-animation">Ekansha</div>
+
+    <p class="name-message">
+      A little name, a lifetime of love.
+      Our precious princess! 💕
+    </p>
+
+    <div class="confetti-message">🌸 ✨ 🎉 💖 🎉 ✨ 🌸</div>
+
+  </div>
+
+</section>
+
+<!-- BABY MEMORIES -->
+
+<section class="section memories" id="memories">
+
+  <div class="section-icon">📸</div>
+
+  <p class="eyebrow">OUR BEAUTIFUL JOURNEY</p>
+
+  <h2>Little Moments, Big Memories</h2>
+
+  <p class="section-description">
+    Every smile, every little moment and every memory
+    makes our world more beautiful.
+  </p>
+
+  <div class="gallery">
+
+    <div class="gallery-card">
+      <img src="./images/papa2.jpeg" alt="Baby first memory">
+      <h3>Our Little Angel</h3>
+      <p>The beginning of forever ❤️</p>
+    </div>
+
+    <div class="gallery-card">
+      <img src="./images/papa42.jpeg" alt="Baby smile">
+      <h3>Sweet Little Smile</h3>
+      <p>The smile that melts our hearts 💗</p>
+    </div>
+
+    <div class="gallery-card">
+      <img src="./images/papa36.jpeg" alt="Baby memories">
+      <h3>Precious Moments</h3>
+      <p>Memories to treasure forever 🌸</p>
+    </div>
+
+    <div class="gallery-card">
+      <img src="./images/papa32.jpeg" alt="Baby family photo">
+      <h3>Our Happy Family</h3>
+      <p>Our greatest blessing 👨‍👩‍👧</p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- SLIDESHOW -->
+<section class="section slideshow-section">
+
+  <p class="eyebrow">A JOURNEY FULL OF LOVE</p>
+
+  <h2>Memorable Moments</h2>
+
+  <div class="slideshow-card">
+
+    <img id="slideImage" src="./images/papa23.jpeg" alt="Baby memories">
+    <div id="slideCaption">Our Little Angel 💗</div>
+
+    <div class="slide-controls">
+      <button id="prevSlide">❮</button>
+      <button id="nextSlide">❯</button>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- CEREMONY DETAILS -->
+
+<section class="section ceremony">
+
+  <div class="section-icon">🪷</div>
+
+  <p class="eyebrow">SAVE THE DATE</p>
+
+  <h2>Let's Celebrate Together</h2>
+
+  <div class="ceremony-card">
+
+    <div class="detail-icon">🎀</div>
+
+    <h3>Naming Ceremony</h3>
+
+    <div class="gold-line"></div>
+
+    <p>📅 Saturday, 26 December 2026</p>
+
+    <p>⏰ Time: 8AM</p>
+
+    <p>📍 Venue: Our Residence, Rajendrapalem, Koyyuru.</p>
+
+    <a class="map-button"
+       href="https://maps.app.goo.gl/uzTGcZ6soHmG4qhF9?g_st=ac"
+       target="_blank" rel="noopener">
+       View Location 📍
+    </a>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+  <div class="footer-crown">👑</div>
+
+  <h2>With Love & Blessings</h2>
+
+  <p>
+    Thank you for being a part of our beautiful journey.
+  </p>
+
+  <h3>Our Little Princess 💗</h3>
+
+  <p>26 • 12 • 2026</p>
+
+  <div class="footer-flowers">🌸 💕 🌷 💕 🌸</div>
+
+</footer>
+
+<!-- POPUP -->
+
+<div class="popup-overlay" id="popup" role="dialog" aria-modal="true" aria-labelledby="popupTitle">
+
+  <div class="popup-card">
+
+    <div class="popup-icon">🤫</div>
+
+    <h2 id="popupTitle">A Surprise for Ceremony Day!</h2>
+
+    <p>
+      The sweetest surprise is being saved for the big day.
+      <br><br>
+      Join us on <strong>Saturday, 26 December 2026</strong>.
+      Our little princess's name will be revealed!
+    </p>
+
+    <button id="closePopup">I'll be there 💗</button>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
